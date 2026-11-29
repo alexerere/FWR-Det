@@ -2,8 +2,13 @@
 
 ## Download
 
+- [Download FWR-Det from Google Drive](https://drive.google.com/drive/folders/1-A-BCQRtWZDxYc2VRFkrD6KO2O1wknYJ?usp=drive_link)
 - [Download FWR-Det from Baidu Netdisk](https://pan.baidu.com/s/1hx9EG1PcTIEW3zdF7diitw)
-- Access code: gsrh
+  - Access code: `gsrh`
+
+Download the images and bounding-box annotations from either location.
+Keep the predefined training, validation and test splits described below.
+The dataset configuration file is provided in ['data.yaml'](data.yaml).
 
 FWR-Det is a ground-view image dataset for fixed-wing unmanned aerial vehicle detection in vision-assisted recovery. The dataset contains 11361 RGB images and 11490 bounding-box annotations for a single UAV class. Images were extracted from 113 video clips, with each clip assigned to one subset.
 
