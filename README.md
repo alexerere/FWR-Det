@@ -1,5 +1,23 @@
 # FWR-Det
 
+## Usage and responsible use
+
+FWR-Det supports research on ground-view detection of fixed-wing UAVs,
+including vision-assisted recovery. For comparisons with the reported
+benchmark, use the predefined training, validation and test splits.
+Report any changes to the data or evaluation protocol.
+
+Users should follow applicable legal and institutional requirements
+and respect privacy when using the data. Questions about the dataset
+or its annotations can be directed to the corresponding author.
+
+## Citation
+
+If you use FWR-Det in your research, please cite the dataset repository:
+
+Yao, Y., Wu, J., Zhu, J. and Hao, Y. FWR-Det. GitHub (2026).
+https://github.com/alexerere/FWR-Det
+
 ## Download
 
 - [Download FWR-Det from Google Drive](https://drive.google.com/drive/folders/1-A-BCQRtWZDxYc2VRFkrD6KO2O1wknYJ?usp=drive_link)  
