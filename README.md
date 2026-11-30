@@ -78,17 +78,6 @@ Users should follow applicable legal and institutional requirements
 and respect privacy when using the data. Questions about the dataset
 or its annotations can be directed to the corresponding author.
 
-## License
-
-The FWR-Det dataset, including its RGB images, bounding-box annotations
-and predefined data splits, is licensed under the
-[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-
-You may share and adapt the licensed material, including for commercial
-purposes, provided that you give appropriate credit, link to the license
-and indicate any changes.
-
-See [LICENSE](LICENSE) for the full license text.
 
 ## Citation
 
