@@ -1,22 +1,6 @@
 # FWR-Det
 
-## Usage and responsible use
 
-FWR-Det supports research on ground-view detection of fixed-wing UAVs,
-including vision-assisted recovery. For comparisons with the reported
-benchmark, use the predefined training, validation and test splits.
-Report any changes to the data or evaluation protocol.
-
-Users should follow applicable legal and institutional requirements
-and respect privacy when using the data. Questions about the dataset
-or its annotations can be directed to the corresponding author.
-
-## Citation
-
-If you use FWR-Det in your research, please cite the dataset repository:
-
-Yao, Y., Wu, J., Zhu, J. and Hao, Y. FWR-Det. GitHub (2026).
-https://github.com/alexerere/FWR-Det
 
 ## Download
 
@@ -75,6 +59,40 @@ The class identifier is `0` for `UAV`. Centre coordinates and box dimensions are
 ## Dataset configuration
 
 The configuration example in `data.yaml` defines the single class and the three image subsets. Set `path` to the absolute location of the downloaded `FWR-DET` directory before using it with a compatible detector implementation. Keep the predefined splits for comparison with the manuscript results.
+
+## Usage and responsible use
+
+FWR-Det supports research on ground-view detection of fixed-wing UAVs,
+including vision-assisted recovery. For comparisons with the reported
+benchmark, use the predefined training, validation and test splits.
+Report any changes to the data or evaluation protocol.
+
+Users should follow applicable legal and institutional requirements
+and respect privacy when using the data. Questions about the dataset
+or its annotations can be directed to the corresponding author.
+
+## License
+
+The FWR-Det dataset, including its RGB images, bounding-box annotations
+and predefined data splits, is licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You may share and adapt the licensed material, including for commercial
+purposes, provided that you give appropriate credit, link to the license
+and indicate any changes.
+
+See [LICENSE](LICENSE) for the full license text.
+
+## Citation
+
+If you use FWR-Det in your research, please cite the dataset repository:
+
+Yao, Y., Wu, J., Zhu, J. and Hao, Y. FWR-Det. GitHub (2026).
+https://github.com/alexerere/FWR-Det
+
+
+
+
 
 ## Authors and contact
 
