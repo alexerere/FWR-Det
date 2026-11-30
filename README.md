@@ -2,7 +2,7 @@
 
 ## Download
 
-- [Download FWR-Det from Google Drive](https://drive.google.com/drive/folders/1-A-BCQRtWZDxYc2VRFkrD6KO2O1wknYJ?usp=drive_link)   (We will finish Uploading in 14h.)
+- [Download FWR-Det from Google Drive](https://drive.google.com/drive/folders/1-A-BCQRtWZDxYc2VRFkrD6KO2O1wknYJ?usp=drive_link)  
 - [Download FWR-Det from Baidu Netdisk](https://pan.baidu.com/s/1hx9EG1PcTIEW3zdF7diitw)
   - Access code: `gsrh`
 
