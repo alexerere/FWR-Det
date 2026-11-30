@@ -1,6 +1,6 @@
 # FWR-Det
 
-##Overview
+## Overview
 
 Ground-based visual detection supports the vision-assisted recovery of fixed-wing unmanned aerial vehicles (UAVs). During approach, changes in apparent size and orientation alter the target outline and the detail available for detection. Background clutter and varying illumination can further affect target visibility.
 
